@@ -25,8 +25,9 @@ A modern full-stack web application using Django backend with Vue.js frontend, c
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+mkdir myproject
 cd myproject
+git clone <repository-url> .
 ```
 
 ### 2. Create and activate virtual environment
@@ -55,10 +56,10 @@ npm install
 
 ### 5. Create environment file
 
-Create a `.env` file in the project root:
+Create a `.env` file in the `myproject`:
 
 ```bash
-SECRET_KEY='your-secret-key-here'
+SECRET_KEY="your-secret-key-here"
 ```
 
 You can generate a secret key using:
@@ -108,7 +109,7 @@ docker-compose up
 
 This will start both Django and Vite servers automatically.
 
-**Note:** You still need to run migrations on first setup:
+**Note:** If you're using Docker exclusively (without running local setup), run migrations on first setup:
 ```bash
 docker-compose run web uv run python manage.py migrate
 ```
